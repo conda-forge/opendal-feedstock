@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.47.12"
+  version: "0.48.0"
 
 package:
   name: opendal
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/opendal/opendal-${{ version }}.tar.gz
-  sha256: 543fa5857858012bbb57c0ba8734209d4a3e531599ca976ee23dc60920dfcd95
+  sha256: 0468201a69faa89b2dcdba3df81b2cd3ed8108334283db95b9f227fd9ab78c06
 
 build:
   number: 0
